@@ -1,0 +1,83 @@
+import {tmpUser, tmpUser1} from '../assets/icons';
+
+export const inboxData = [
+  {
+    id: 1,
+    name: 'Fahime Rafiei',
+    isUnread: true,
+    user: tmpUser,
+    seen: false,
+    second: 10,
+    isSelected: false,
+  },
+  {
+    id: 2,
+    name: 'Abelson',
+    isUnread: false,
+    user: tmpUser1,
+    seen: true,
+    second: 20,
+  },
+  {
+    id: 3,
+    name: 'Cathor',
+    isUnread: true,
+    user: tmpUser,
+    seen: false,
+    second: 10,
+    isSelected: false,
+  },
+  {
+    id: 4,
+    name: 'Steven',
+    isUnread: true,
+    user: tmpUser1,
+    seen: false,
+    second: 30,
+  },
+  {
+    id: 5,
+    name: 'Franklin',
+    isUnread: false,
+    user: tmpUser1,
+    seen: true,
+    second: 10,
+    isSelected: false,
+  },
+  {
+    id: 6,
+    name: 'Henry Ward',
+    isUnread: true,
+    user: tmpUser,
+    seen: false,
+    second: 20,
+  },
+  {
+    id: 7,
+    name: 'Jacob Jones',
+    isUnread: false,
+    user: tmpUser,
+    seen: true,
+    second: 10,
+    isSelected: false,
+  },
+  {
+    id: 8,
+    name: 'Lilly',
+    isUnread: true,
+    user: tmpUser1,
+    seen: false,
+    second: 10,
+    isSelected: false,
+  },
+];
+
+export const msgList = [
+  {id: 1, isCurrentUser: true},
+  {id: 2, isCurrentUser: true},
+  {id: 3, isCurrentUser: false},
+  {id: 4, isCurrentUser: true},
+  {id: 5, isCurrentUser: false},
+  {id: 6, isCurrentUser: false},
+  {id: 7, isCurrentUser: true},
+];
